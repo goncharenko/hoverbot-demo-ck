@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Abstract figure illustration in amber and deep blue">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1c2a5a"/><stop offset="1" stop-color="#3a4d99"/></linearGradient></defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <circle cx="400" cy="380" r="230" fill="#f4b73f" opacity="0.95"/>
+  <circle cx="400" cy="380" r="170" fill="#ffd77a" opacity="0.8"/>
+  <path d="M0 760 L260 600 L430 720 L620 560 L800 690 L800 1000 L0 1000Z" fill="#141f45"/>
+  <ellipse cx="400" cy="860" rx="210" ry="34" fill="#0d1532"/>
+  <rect x="360" y="520" width="80" height="330" rx="14" fill="#f2efe6"/>
+  <polygon points="300,560 400,480 500,560 400,620" fill="#e2553d"/>
+  <circle cx="400" cy="450" r="46" fill="#f2efe6"/>
+  <rect x="330" y="850" width="140" height="22" rx="6" fill="#e2553d"/>
+</svg>

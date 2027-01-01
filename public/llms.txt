@@ -1,0 +1,13 @@
+# Kestrel & Kit Collectibles (HoverBot demo)
+
+> Kestrel & Kit Collectibles is a fictional Singapore collectibles shop, built to demonstrate a HoverBot AI assistant answering from a knowledge base. It is not a real business; every product, price, date and policy is invented.
+
+The assistant answers questions about pre-order deposits and release windows, allocation cuts, mixed orders, restocks, shipping and returns, and hands you to a person when it cannot approve something. Full text: https://hoverbot-demo-ck.vercel.app/llms-full.txt
+
+- [Products](https://hoverbot-demo-ck.vercel.app/products): five invented products with prices and availability
+- [Pre-orders](https://hoverbot-demo-ck.vercel.app/preorders): the invented 20% deposit, release windows and cancelling rule
+- [Allocation cuts](https://hoverbot-demo-ck.vercel.app/allocation-cuts): what happens to your deposit when the maker sends fewer units
+- [Shipping & returns](https://hoverbot-demo-ck.vercel.app/shipping): mixed orders, delivery and the sealed-item returns rule
+- [Contact](https://hoverbot-demo-ck.vercel.app/contact): email and team hours
+- [HoverBot](https://www.hoverbot.ai): the AI chatbot platform this demo shows
+- [All demos](https://demo.hoverbot.ai): other industry demos

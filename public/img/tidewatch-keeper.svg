@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Abstract figure illustration in sea green and coral">
+  <rect width="800" height="1000" fill="#d8f0ea"/>
+  <path d="M0 620 Q100 570 200 620 T400 620 T600 620 T800 620 V1000 H0Z" fill="#7cc9bd"/>
+  <path d="M0 720 Q100 670 200 720 T400 720 T600 720 T800 720 V1000 H0Z" fill="#2f9c91"/>
+  <path d="M0 830 Q100 780 200 830 T400 830 T600 830 T800 830 V1000 H0Z" fill="#17695f"/>
+  <circle cx="620" cy="200" r="90" fill="#ff8a6b"/>
+  <rect x="370" y="300" width="60" height="380" rx="12" fill="#0f3c42"/>
+  <polygon points="330,300 400,210 470,300" fill="#ff8a6b"/>
+  <rect x="345" y="410" width="110" height="28" fill="#fff6e6"/>
+  <rect x="345" y="500" width="110" height="28" fill="#fff6e6"/>
+  <circle cx="400" cy="340" r="14" fill="#fff6e6"/>
+  <rect x="310" y="670" width="180" height="30" rx="8" fill="#0f3c42"/>
+</svg>

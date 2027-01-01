@@ -1,0 +1,29 @@
+{
+  "name": "hoverbot-demo-ck",
+  "version": "0.1.0",
+  "private": true,
+  "description": "HoverBot demo: Kestrel & Kit Collectibles, a fictional collectibles shop",
+  "scripts": {
+    "dev": "next dev",
+    "build": "npm run verify:fiction && next build",
+    "start": "next start",
+    "lint": "next lint",
+    "verify:fiction": "node scripts/verify-fiction-disclosure.mjs"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^1.5.0",
+    "hoverbot-demo-kit": "github:goncharenko/hoverbot-demo-kit#v0.1.0",
+    "lucide-react": "^0.561.0",
+    "next": "16.4.6",
+    "react": "19.1.1",
+    "react-dom": "19.1.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.13",
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "tailwindcss": "^4.1.13",
+    "typescript": "^5.6.3"
+  }
+}

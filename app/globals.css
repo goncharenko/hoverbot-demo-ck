@@ -1,0 +1,247 @@
+@import "tailwindcss";
+
+/*
+  Tailwind v3 set `cursor: pointer` on buttons in its preflight. v4 removed it, so every
+  button in a v4 app shows a text caret unless the base rule is restored. Restored here.
+*/
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+}
+
+:root {
+  /* Kestrel & Kit palette: cool mist paper, deep ink, a teal accent with amber and coral touches. Light, like the
+     furniture, hardware and bakery siblings. The HoverBot design system stops at the demo bar. */
+  --ff-ink: #14262e;
+  --ff-slate: #4b606a;
+  --ff-faint: #74878f;
+  --ff-line: rgb(20 38 46 / 0.12);
+  --ff-mist: rgb(20 38 46 / 0.06);
+  --ff-accent: #1d6b74;
+  --ff-sage: #3f8f6a;
+  --ff-clay: #f0a58a;
+  --ff-ochre: #e3a83f;
+  --ff-oat: rgb(20 38 46 / 0.1);
+  --ff-bg: #f3f7f8;
+}
+
+@theme inline {
+  --font-sans: var(--font-hanken), ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-serif: var(--font-instrument), "Iowan Old Style", "Palatino Linotype", Georgia, serif;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: var(--ff-bg);
+  color: var(--ff-ink);
+  /* The demo bar is fixed at 44px, and the scenario panel hangs under it while it is open
+     (components/demo-bar.tsx sets its height). Everything else starts below both. */
+  padding-top: calc(44px + var(--hb-panel-h, 0px));
+  transition: padding-top 0.25s ease;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* The site's own classes live in the components layer, so a Tailwind utility on the same
+   element (`max-sm:hidden` on a pill, say) still wins. Unlayered, they beat every utility. */
+@layer components {
+  /* Headlines: bold grotesk, with the last words in italic serif. */
+  .ff-display {
+    font-family: var(--font-sans);
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 1;
+  }
+  .ff-display em { font-family: var(--font-serif); font-style: italic; font-weight: 400; letter-spacing: -0.01em; }
+
+  .ff-serif { font-family: var(--font-sans); font-weight: 600; letter-spacing: -0.01em; }
+
+  .ff-eyebrow {
+    font-size: 0.6875rem;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--ff-faint);
+  }
+
+  /* The small chip above the hero headline: one true fact, never "trusted by". */
+  .ff-chip {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    border-radius: 9999px;
+    background: rgb(20 38 46 / 0.08);
+    box-shadow: inset 0 0 0 1px var(--ff-line);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    padding: 0.4rem 0.9rem;
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: var(--ff-slate);
+  }
+
+  /* Figures line up in columns. */
+  .ff-num { font-variant-numeric: tabular-nums; }
+
+  /* The two buttons the whole site uses: white pill, and a soft glass pill. */
+  .ff-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    border-radius: 9999px;
+    background: #1d6b74;
+    padding: 0.5rem 1.1rem;
+    font-size: 0.8125rem;
+    font-weight: 600;
+    color: #fbf8f1;
+    transition: background-color 0.15s ease, transform 0.15s ease;
+  }
+  .ff-pill:hover { background: #14545c; }
+  .ff-pill:active { transform: scale(0.98); }
+  .ff-pill-soft {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+    border-radius: 9999px;
+    background: rgb(20 38 46 / 0.07);
+    box-shadow: inset 0 0 0 1px var(--ff-line);
+    padding: 0.5rem 1rem;
+    font-size: 0.8125rem;
+    font-weight: 500;
+    color: var(--ff-ink);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+    transition: background-color 0.15s ease, box-shadow 0.15s ease;
+  }
+  .ff-pill-soft:hover { background: rgb(20 38 46 / 0.12); }
+  .ff-pill-on,
+  .ff-pill-on:hover { background: #1d6b74; color: #fbf8f1; box-shadow: none; }
+
+  /* The glass pill nav bar: one frosted capsule holding the whole header row. */
+  .ff-nav-pill {
+    border-radius: 9999px;
+    background: rgb(20 38 46 / 0.06);
+    box-shadow: inset 0 0 0 1px var(--ff-line);
+    backdrop-filter: blur(16px) saturate(140%);
+    -webkit-backdrop-filter: blur(16px) saturate(140%);
+  }
+
+  /* The frosted card floating at the right, holding one figure from knowledge/. */
+  .ff-frost-card {
+    border-radius: 24px;
+    background: rgb(20 38 46 / 0.08);
+    box-shadow: inset 0 0 0 1px rgb(20 38 46 / 0.16), 0 30px 60px -20px rgb(20 38 46 / 0.18);
+    backdrop-filter: blur(20px) saturate(140%);
+    -webkit-backdrop-filter: blur(20px) saturate(140%);
+  }
+
+  .ff-link {
+    font-size: 0.8125rem;
+    font-weight: 500;
+    color: var(--ff-ink);
+    text-decoration: underline;
+    text-decoration-color: rgb(20 38 46 / 0.3);
+    text-underline-offset: 4px;
+    transition: text-decoration-color 0.15s ease;
+  }
+  .ff-link:hover { text-decoration-color: currentColor; }
+
+  /* The streaks of light fade into the page: sideways on a wide screen, downwards on a phone. */
+  .ff-glow {
+    -webkit-mask-image: linear-gradient(to bottom, #000 0%, #000 40%, transparent 90%);
+    mask-image: linear-gradient(to bottom, #000 0%, #000 40%, transparent 90%);
+  }
+  @media (min-width: 768px) {
+    .ff-glow {
+      -webkit-mask-image: linear-gradient(to right, transparent 0%, #000 46%);
+      mask-image: linear-gradient(to right, transparent 0%, #000 46%);
+    }
+  }
+
+  /* The hero's streak field: light trails crossing the dark frame, read as movement. */
+  .ff-hero-photo {
+    -webkit-mask-image: linear-gradient(to top, #000 0%, #000 55%, transparent 100%);
+    mask-image: linear-gradient(to top, #000 0%, #000 55%, transparent 100%);
+  }
+
+  /* A range input drawn as a tape: a hairline with one light thumb. */
+  .ff-range {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 100%;
+    height: 28px;
+    background: transparent;
+    cursor: pointer;
+  }
+  .ff-range::-webkit-slider-runnable-track { height: 2px; border-radius: 2px; background: var(--ff-line); }
+  .ff-range::-moz-range-track { height: 2px; border-radius: 2px; background: var(--ff-line); }
+  .ff-range::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    margin-top: -9px;
+    height: 20px;
+    width: 20px;
+    border-radius: 9999px;
+    background: #1d6b74;
+    border: 3px solid var(--ff-bg);
+    box-shadow: 0 0 0 1px #1d6b74, 0 6px 14px -6px rgb(20 38 46 / 0.18);
+    transition: transform 0.15s ease;
+  }
+  .ff-range::-moz-range-thumb {
+    height: 14px;
+    width: 14px;
+    border-radius: 9999px;
+    background: #1d6b74;
+    border: 3px solid var(--ff-bg);
+    box-shadow: 0 0 0 1px #1d6b74, 0 6px 14px -6px rgb(20 38 46 / 0.18);
+  }
+  .ff-range:active::-webkit-slider-thumb { transform: scale(1.12); }
+  .ff-range:focus-visible { outline: 2px solid var(--ff-accent); outline-offset: 4px; border-radius: 6px; }
+}
+
+/* ------------------------------------------------------------------ motion
+
+   Quiet and slow. The light trails drift, a section rises into place the first time it is
+   scrolled to, and anything measured (a total, a size) moves to its new value instead of
+   jumping. Entrances are declared with `both`, so server markup is already in its starting
+   state. */
+
+@keyframes ff-rise { from { opacity: 0; transform: translateY(16px); } }
+.ff-rise { animation: ff-rise 0.8s cubic-bezier(0.2, 0.8, 0.2, 1) both; }
+
+@keyframes ff-fade { from { opacity: 0; } }
+.ff-fade { animation: ff-fade 1.2s ease both; }
+
+/* components/reveal.tsx adds .ff-wait to anything still below the fold, and removes it when
+   it scrolls into view. Without script nothing is ever hidden. */
+.ff-reveal { transition: opacity 0.9s cubic-bezier(0.2, 0.8, 0.2, 1), transform 0.9s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.ff-reveal.ff-wait { opacity: 0; transform: translateY(22px); }
+
+@keyframes ff-drift-a { 50% { transform: translate(3%, -4%) scale(1.06); } }
+@keyframes ff-drift-b { 50% { transform: translate(-4%, 3%) scale(0.96); } }
+.ff-drift-a { animation: ff-drift-a 19s ease-in-out infinite; }
+.ff-drift-b { animation: ff-drift-b 23s ease-in-out infinite; }
+
+/* A streak settles: slightly large as it arrives, and a little closer under the pointer. */
+.ff-photo img { transition: transform 1.4s cubic-bezier(0.2, 0.8, 0.2, 1); }
+.ff-wait .ff-photo img, .ff-photo.ff-wait img { transform: scale(1.06); }
+.ff-photo:hover img { transform: scale(1.03); }
+
+@keyframes ff-growx { from { transform: scaleX(0); } }
+.ff-growx { transform-origin: left; animation: ff-growx 1s cubic-bezier(0.2, 0.9, 0.2, 1) both; }
+
+@keyframes ff-ping { from { transform: scale(1); opacity: 0.7; } 70%, to { transform: scale(2.2); opacity: 0; } }
+.ff-ping { animation: ff-ping 2.4s ease-out infinite; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .ff-rise, .ff-fade, .ff-growx, .ff-drift-a, .ff-drift-b, .ff-ping { animation: none; }
+  .ff-ping { display: none; }
+  .ff-reveal, .ff-photo img { transition: none; }
+  .ff-reveal.ff-wait { opacity: 1; transform: none; }
+  .ff-wait .ff-photo img, .ff-photo.ff-wait img { transform: none; }
+}

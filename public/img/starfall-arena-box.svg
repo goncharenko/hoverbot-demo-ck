@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Abstract card box illustration in violet and magenta">
+  <rect width="800" height="1000" fill="#2b1650"/>
+  <g fill="#fff" opacity="0.85"><circle cx="110" cy="130" r="5"/><circle cx="680" cy="190" r="7"/><circle cx="240" cy="260" r="4"/><circle cx="600" cy="90" r="4"/><circle cx="90" cy="420" r="6"/><circle cx="710" cy="470" r="5"/></g>
+  <polygon points="200,380 600,380 650,780 150,780" fill="#7b3fe4"/>
+  <polygon points="200,380 600,380 585,330 215,330" fill="#a56bff"/>
+  <polygon points="150,780 650,780 620,830 180,830" fill="#4a1f9e"/>
+  <polygon points="400,470 430,560 525,565 450,625 478,715 400,662 322,715 350,625 275,565 370,560" fill="#ffc94d"/>
+  <rect x="235" y="400" width="330" height="16" rx="8" fill="#ff4fa3"/>
+  <rect x="270" y="770" width="260" height="14" rx="7" fill="#ff4fa3"/>
+</svg>

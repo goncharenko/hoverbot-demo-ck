@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Abstract blind box illustration in teal and yellow">
+  <rect width="800" height="1000" fill="#fff1b8"/>
+  <circle cx="620" cy="190" r="110" fill="#ffd23f"/>
+  <rect x="60" y="120" width="120" height="120" rx="24" fill="#3bb3a8" opacity="0.5" transform="rotate(14 120 180)"/>
+  <polygon points="240,420 560,420 560,800 240,800" fill="#168c86"/>
+  <polygon points="240,420 560,420 620,360 300,360" fill="#4fc9bd"/>
+  <polygon points="560,420 620,360 620,740 560,800" fill="#0d605d"/>
+  <text x="400" y="640" font-family="Georgia, serif" font-size="230" font-weight="700" fill="#fff1b8" text-anchor="middle">?</text>
+  <ellipse cx="400" cy="845" rx="230" ry="26" fill="#0d605d" opacity="0.3"/>
+  <circle cx="150" cy="880" r="30" fill="#ff7a59"/><circle cx="650" cy="880" r="20" fill="#ff7a59"/>
+</svg>

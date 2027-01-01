@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Abstract blind box illustration in moss green and peach">
+  <rect width="800" height="1000" fill="#f7e2cf"/>
+  <circle cx="160" cy="160" r="90" fill="#f5b78a"/>
+  <circle cx="690" cy="300" r="60" fill="#e9956a"/>
+  <polygon points="240,420 560,420 560,800 240,800" fill="#5d8a3a"/>
+  <polygon points="240,420 560,420 620,360 300,360" fill="#8cb95a"/>
+  <polygon points="560,420 620,360 620,740 560,800" fill="#3f6428"/>
+  <text x="400" y="640" font-family="Georgia, serif" font-size="230" font-weight="700" fill="#f7e2cf" text-anchor="middle">?</text>
+  <ellipse cx="400" cy="845" rx="230" ry="26" fill="#3f6428" opacity="0.35"/>
+  <path d="M90 920 q60 -60 120 0 t120 0" fill="none" stroke="#5d8a3a" stroke-width="10" stroke-linecap="round"/>
+</svg>
